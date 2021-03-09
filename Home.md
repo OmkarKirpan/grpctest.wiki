@@ -1,0 +1,3 @@
+Welcome to the grpctest wiki!
+
+grpc_tools_node_protoc --proto_path=$fpath/external --proto_path=$fpath/proto --plugin=protoc-gen-ts=$npath/protoc-gen-ts --plugin=protoc-gen-grpc=$npath/grpc_tools_node_protoc_plugin --js_out=import_style=commonjs,binary:$fpath/compiled --ts_out=grpc_js:$fpath/compiled --grpc_out=grpc_js:$fpath/compiled --proto_path=$fpath/proto/ --proto_path=$fpath/external/ $fpath/proto/fabric/api/*.proto $fpath/proto/fabric/type/*.proto $fpath/proto/fabric/type/**/*.proto $fpath/proto/fabric/type/**/**/*.proto $fpath/proto/lwc/type/**/**/*.proto $fpath/proto/fabric/service/**/**/*.proto $fpath/external/**/**/*.proto $fpath/external/**/*.proto
